@@ -2,6 +2,7 @@
   "name": "wrestling-registry",
   "version": "1.0.0",
   "type": "module",
+  "packageManager": "pnpm@9.15.9",
   "description": "Wrestling Heritage Registry website",
   "scripts": {
     "test": "jest --passWithNoTests --testPathIgnorePatterns=\"e2e\"",

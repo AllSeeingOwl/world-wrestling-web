@@ -11,13 +11,13 @@ wrestlers_involved:
 event_name: 'Kuramae Kokugikan, Tokyo'
 era: '1980s'
 description: 'The debut of a real wrestler as Tiger Mask, the hero of manga and anime, whose high-flying style changed junior heavyweight wrestling.'
-source_material: 'NJPW card, Kuramae Kokugikan, Tokyo, 23 April 1981; Satoru Sayama and Tiger Mask (professional wrestling) (Wikipedia); Puroresu.com and History of Wrestling profiles'
+source_material: 'NJPW card, Kuramae Kokugikan, Tokyo, 23 April 1981; Satoru Sayama and Tiger Mask (professional wrestling) (Wikipedia); Puroresu.com profile'
 context_statement: "Satoru Sayama's debut as Tiger Mask turned a fictional hero into a real wrestler, and his fast, acrobatic style influenced junior heavyweight wrestling around the world."
 external_links:
   - name: 'Satoru Sayama (Wikipedia)'
     url: 'https://en.wikipedia.org/wiki/Satoru_Sayama'
-  - name: 'History of Wrestling: Tiger Mask'
-    url: 'https://historyofwrestling.com/tiger-mask'
+  - name: 'Tiger Mask (professional wrestling) (Wikipedia)'
+    url: 'https://en.wikipedia.org/wiki/Tiger_Mask_(professional_wrestling)'
 ---
 
 On 23 April 1981, at the Kuramae Kokugikan in Tokyo, a masked wrestler made his debut for New Japan Pro-Wrestling (NJPW) as Tiger Mask, and defeated the British wrestler Dynamite Kid. Under the mask was Satoru Sayama.

@@ -16,5 +16,5 @@ jobs:
       - name: Check links in Markdown
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --verbose --no-progress './*.md' './src/content/**/*.md'
+          args: --config lychee.toml --verbose --no-progress './*.md' './src/content/**/*.md'
           fail: true

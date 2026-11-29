@@ -18,7 +18,7 @@ external_links:
   - name: 'CBS Sports: Firefly Fun House and Boneyard matches lead WrestleMania 36'
     url: 'https://www.cbssports.com/wwe/news/wwe-wrestlemania-36-results-firefly-funhouse-boneyard-matches-lead-best-moments-from-surreal-2020-show'
   - name: 'GameSpot: the Boneyard Match was a wild event'
-    url: 'https://gamespot.com/articles/wrestlemania-36-the-boneyard-match-was-a-wild-even/1100-6475648/'
+    url: 'https://www.gamespot.com/articles/wrestlemania-36-the-boneyard-match-was-a-wild-even/1100-6475648/'
 components:
   - title: 'The Boneyard Match: The Undertaker vs. AJ Styles'
     date: '2020-04-04'

@@ -14,7 +14,7 @@ source_material: 'AJPW Super Power Series broadcast, Nippon Budokan, Tokyo, 3 Ju
 context_statement: 'Built on years of shared history between former partners, this match became the reference point for the "King''s Road" style and is still cited as one of the greatest matches ever wrestled.'
 external_links:
   - name: 'F4W Online: Daily Pro Wrestling History (06/03)'
-    url: 'https://www.f4wonline.com/news/other-wrestling/daily-pro-wrestling-history-all-time-classic-misawa-vs-kawada-match'
+    url: 'https://www.f4wonline.com/news/other-wrestling/daily-pro-wrestling-history-all-time-classic-misawa-vs-kawada-match/'
   - name: 'Mitsuharu Misawa (Wikipedia)'
     url: 'https://en.wikipedia.org/wiki/Mitsuharu_Misawa'
 ---

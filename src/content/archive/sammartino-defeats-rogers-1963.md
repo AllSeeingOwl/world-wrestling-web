@@ -18,7 +18,7 @@ external_links:
   - name: 'Bruno Sammartino (Wikipedia)'
     url: 'https://en.wikipedia.org/wiki/Bruno_Sammartino'
   - name: "Wrestling Inc: Bruno Sammartino's 48-second match"
-    url: 'https://www.wrestlinginc.com/1091684/bruno-sammartinos-48-second-match-led-to-a-wwwf-title-run-that-lasted-nearly-8-years'
+    url: 'https://www.wrestlinginc.com/1091684/bruno-sammartinos-48-second-match-led-to-a-wwwf-title-run-that-lasted-nearly-8-years/'
 ---
 
 On 17 May 1963, at Madison Square Garden in New York City, Bruno Sammartino defeated Buddy Rogers for the World Wide Wrestling Federation (WWWF) World Heavyweight Championship. The match lasted under a minute; most sources give 48 seconds.

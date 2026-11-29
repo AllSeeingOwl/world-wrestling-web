@@ -18,7 +18,7 @@ external_links:
   - name: 'The Wrestler (2008 film) (Wikipedia)'
     url: 'https://en.wikipedia.org/wiki/The_Wrestler_(2008_film)'
   - name: "The Hollywood Reporter: 'Wrestler' wins Venice's Golden Lion"
-    url: 'https://www.hollywoodreporter.com/business/business-news/wrestler-wins-venices-golden-lion-118684'
+    url: 'https://www.hollywoodreporter.com/business/business-news/wrestler-wins-venices-golden-lion-118684/'
 ---
 
 _The Wrestler_ is a film directed by Darren Aronofsky and written by Robert Siegel. It premiered at the 65th Venice Film Festival in September 2008 and won the festival's top prize, the Golden Lion, the following day. Mickey Rourke stars as Randy "The Ram" Robinson, a wrestler who headlined arenas in the 1980s and now works small independent shows, alongside Marisa Tomei and Evan Rachel Wood.

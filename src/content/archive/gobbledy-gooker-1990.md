@@ -17,7 +17,7 @@ external_links:
   - name: 'The Gobbledy Gooker (Wikipedia)'
     url: 'https://en.wikipedia.org/wiki/The_Gobbledy_Gooker'
   - name: "Mental Floss: wrestling's most bizarre gimmick, 25 years later"
-    url: 'https://www.mentalfloss.com/article/71655/gobbledy-gooker-wrestlings-most-bizarre-gimmick-25-years-later'
+    url: 'https://www.mentalfloss.com/sports/gobbledy-gooker-wrestlings-most-bizarre-gimmick-25-years-later'
 ---
 
 For several weeks in late 1990, the World Wrestling Federation (WWF) displayed a giant egg at its shows and on television, inviting fans to guess what was inside. The egg hatched at Survivor Series, broadcast on Thanksgiving night, 22 November 1990, from the Hartford Civic Center in Connecticut.

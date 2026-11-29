@@ -14,9 +14,9 @@ source_material: 'WWE Raw broadcast, Cricket Arena, Charlotte, North Carolina, 6
 context_statement: "Trish Stratus and Lita's championship match was the first women's match to main event Raw, a milestone that later generations of women wrestlers would build on."
 external_links:
   - name: 'Wrestling Inc: Trish Stratus looks back on the Raw main event'
-    url: 'https://www.wrestlinginc.com/1732558/trish-stratus-looks-back-historic-wwe-raw-main-event-lita'
+    url: 'https://www.wrestlinginc.com/1732558/trish-stratus-looks-back-historic-wwe-raw-main-event-lita/'
   - name: "Wrestling Inc: Lita on being part of Raw's first women's main event"
-    url: 'https://www.wrestlinginc.com/1227027/lita-recalls-the-feeling-of-being-part-of-wwe-raws-first-womens-main-event'
+    url: 'https://www.wrestlinginc.com/1227027/lita-recalls-the-feeling-of-being-part-of-wwe-raws-first-womens-main-event/'
 ---
 
 On 6 December 2004, in Charlotte, North Carolina, Trish Stratus defended the WWE Women's Championship against Lita in the main event of _Monday Night Raw_. Lita won the title with a moonsault, ending Stratus's reign of 176 days. It was the first time a women's match had closed an episode of _Raw_.

@@ -16,7 +16,7 @@ external_links:
   - name: 'Kinnikuman (Wikipedia)'
     url: 'https://en.wikipedia.org/wiki/Kinnikuman'
   - name: 'Mental Floss: a brief history of M.U.S.C.L.E. figures'
-    url: 'https://www.mentalfloss.com/article/31625/brief-history-muscle-figures'
+    url: 'https://www.mentalfloss.com/fun/toys/brief-history-muscle-figures'
 ---
 
 _Kinnikuman_ ("Muscle Man") is a manga by Yudetamago, the pen name of Takashi Shimada and Yoshinori Nakai. It ran in Shueisha's _Weekly Shōnen Jump_ from 1979 to 1987, and a 137-episode anime adaptation by Toei Animation began airing on Nippon Television on 3 April 1983. This entry is dated to the anime's premiere, the first date that can be confirmed precisely; the manga began in 1979.

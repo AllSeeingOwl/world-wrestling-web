@@ -16,7 +16,7 @@ external_links:
   - name: 'ESPN: Shawn Michaels reflects on iconic moments with The Undertaker'
     url: 'https://africa.espn.com/wwe/story/_/id/29206653/shawn-michaels-reflects-iconic-wwe-moments-undertaker'
   - name: 'Philadelphia Inquirer: The Undertaker defeats Shawn Michaels at WrestleMania 26'
-    url: 'https://inquirer.com/philly/blogs/the-squared-circle/Reliving-The-Streak-The-Undertaker-defeats-Shawn-Michaels-at-WrestleMania-26.html'
+    url: 'https://www.inquirer.com/philly/blogs/the-squared-circle/Reliving-The-Streak-The-Undertaker-defeats-Shawn-Michaels-at-WrestleMania-26.html'
 components:
   - title: 'The first match'
     date: '2009-04-05'

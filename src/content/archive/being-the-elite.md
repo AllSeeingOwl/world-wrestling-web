@@ -18,7 +18,7 @@ external_links:
   - name: 'Sports Illustrated: the Young Bucks on bringing back Being The Elite'
     url: 'https://www.si.com/fannation/wrestling/aew/the-young-bucks-talk-about-bringing-back-being-the-elite'
   - name: 'F4W Online: Young Bucks release first Being The Elite video since 2023'
-    url: 'https://www.f4wonline.com/news/aew/young-bucks-bte-return-october-2023'
+    url: 'https://www.f4wonline.com/news/aew/young-bucks-bte-return-october-2023/'
 ---
 
 _Being The Elite_ is a YouTube series created by Matt and Nick Jackson, the tag team known as The Young Bucks. Its first episode was published on 5 May 2016. It is the registry's first entry for content created by wrestlers themselves, which the charter's Expanded Media criteria name directly.

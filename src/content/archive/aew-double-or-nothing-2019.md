@@ -21,7 +21,7 @@ external_links:
   - name: 'Double or Nothing (2019) (Wikipedia)'
     url: 'https://en.wikipedia.org/wiki/Double_or_Nothing_(2019)'
   - name: 'CBS Sports: Jon Moxley makes a stunning debut'
-    url: 'https://www.cbssports.com/wwe/news/aew-double-or-nothing-jon-moxley-formerly-dean-ambrose-makes-a-stunning-debut'
+    url: 'https://www.cbssports.com/wwe/news/aew-double-or-nothing-jon-moxley-formerly-dean-ambrose-makes-a-stunning-debut/'
 ---
 
 On 25 May 2019, All Elite Wrestling (AEW) held its first event, _Double or Nothing_, at the MGM Grand Garden Arena in Las Vegas. About 11,000 people attended, and the show was broadcast on pay-per-view and streaming services.

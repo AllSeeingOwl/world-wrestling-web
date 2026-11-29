@@ -15,7 +15,7 @@ source_material: 'Nacho Libre (dir. Jared Hess, Paramount Pictures; US release 1
 context_statement: "Nacho Libre carried lucha libre's masks, rituals and underdog stories to a mainstream film audience, through a story drawn from a real wrestling priest."
 external_links:
   - name: 'Slash Film: the real story behind Nacho Libre'
-    url: 'https://www.slashfilm.com/2063838/jack-black-comedy-nacho-libre-true-story-explained-fray-tormenta'
+    url: 'https://www.slashfilm.com/2063838/jack-black-comedy-nacho-libre-true-story-explained-fray-tormenta/'
   - name: 'Slam Wrestling: Nacho Libre review'
     url: 'https://slamwrestling.net/reviews/nacho-libre-goes-for-broke-with-broad-comedy/'
 ---

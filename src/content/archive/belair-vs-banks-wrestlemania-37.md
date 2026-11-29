@@ -16,7 +16,7 @@ external_links:
   - name: 'WWE.com: Sasha Banks vs. Bianca Belair results'
     url: 'https://www.wwe.com/shows/wrestlemania/wrestlemania-37/sasha-banks-vs-bianca-belair-results'
   - name: 'CBS Sports: Bianca Belair on her historic main event'
-    url: 'https://www.cbssports.com/wwe/news/bianca-belair-relives-whirlwind-of-emotions-after-wwe-wrestlemania-37-title-victory-in-historic-main-event'
+    url: 'https://www.cbssports.com/wwe/news/bianca-belair-relives-whirlwind-of-emotions-after-wwe-wrestlemania-37-title-victory-in-historic-main-event/'
 ---
 
 On 10 April 2021, Bianca Belair defeated Sasha Banks for the SmackDown Women's Championship in the main event of the first night of WrestleMania 37 in Tampa, Florida. It was the first WrestleMania singles match between two Black women, and only the second time women had main evented WrestleMania.

@@ -14,7 +14,7 @@ source_material: 'Muhammad Ali vs. Antonio Inoki, Nippon Budokan, Tokyo, 26 June
 context_statement: 'Derided as a farce in 1976, the Ali–Inoki contest brought professional wrestling to a worldwide audience and is now remembered as an early step towards mixed martial arts.'
 external_links:
   - name: 'Nippon.com: Ali vs. Inoki, 50 years on'
-    url: 'https://www.nippon.com/en/japan-topics/g02607/'
+    url: 'https://www.nippon.com/en/articles/-/16505'
   - name: 'Muhammad Ali vs. Antonio Inoki (Wikipedia)'
     url: 'https://en.wikipedia.org/wiki/Muhammad_Ali_vs._Antonio_Inoki'
 ---

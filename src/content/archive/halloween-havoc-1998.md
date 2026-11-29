@@ -16,7 +16,7 @@ external_links:
   - name: 'Halloween Havoc (1998) (Wikipedia)'
     url: 'https://en.wikipedia.org/wiki/Halloween_Havoc_(1998)'
   - name: 'Pro Wrestling Torch: Oct. 25 in history'
-    url: 'https://pwtorch.com/artman2/publish/Torch_Today_2/article_74139.shtml'
+    url: 'https://www.pwtorch.com/artman2/publish/Torch_Today_2/article_74139.shtml'
 ---
 
 On 25 October 1998, World Championship Wrestling's (WCW) Halloween Havoc pay-per-view ran well past its scheduled three hours. Many cable systems ended their feeds at the scheduled time, so a large share of paying viewers lost the broadcast during the main event, in which Goldberg defended the WCW World Heavyweight Championship against Diamond Dallas Page.

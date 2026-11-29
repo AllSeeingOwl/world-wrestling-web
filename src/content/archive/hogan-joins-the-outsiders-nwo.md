@@ -14,13 +14,13 @@ wrestlers_involved:
 event_name: 'Bash at the Beach 1996'
 era: '1990s'
 description: "Hulk Hogan's turn against the fans at Bash at the Beach 1996, which created the New World Order and drove WCW to the top of the ratings."
-source_material: 'WCW Bash at the Beach pay-per-view, Ocean Center, Daytona Beach, Florida, 7 July 1996; WWE.com history of WCW; Uproxx and Wrestling Inc retrospectives'
+source_material: 'WCW Bash at the Beach pay-per-view, Ocean Center, Daytona Beach, Florida, 7 July 1996; WWE.com history of WCW; CBS Sports and Wrestling Inc retrospectives'
 context_statement: "Hogan's heel turn turned The Outsiders' invasion into the New World Order, the storyline that powered WCW's long ratings lead over the WWF in the Monday Night Wars."
 external_links:
   - name: 'Bash at the Beach (1996) (Wikipedia)'
     url: 'https://en.wikipedia.org/wiki/Bash_at_the_Beach_(1996)'
-  - name: 'Uproxx: 20 years ago today, Hulk Hogan joined the nWo'
-    url: 'https://uproxx.com/?p=1662020'
+  - name: 'CBS Sports: How Hulk Hogan joining the nWo 20 years ago made wrestling cool again'
+    url: 'https://www.cbssports.com/general/news/how-hulk-hogan-joining-the-nwo-20-years-ago-made-wrestling-cool-again/'
 ---
 
 On 7 July 1996, at WCW's Bash at the Beach pay-per-view in Daytona Beach, Florida, Hulk Hogan revealed himself as the mystery third member of The Outsiders. Scott Hall and Kevin Nash had promised a partner for their match against Sting, Lex Luger and Randy Savage. When Hogan walked to the ring, the crowd assumed he had come to help WCW. Instead he dropped his leg on Savage and joined the invaders.

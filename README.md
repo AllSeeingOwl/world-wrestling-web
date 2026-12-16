@@ -1,12 +1,20 @@
 # Wrestling Heritage Registry
 
-The website of the International Professional Wrestling Heritage Registry (IPWHR), also known as "The Crabtree Catalogue". A definitive collection of professional wrestling's most significant moments, designed to identify, categorize, and preserve heritage for future generations.
+**Wrestling Heritage Registry** is a public, community-reviewed archive of important moments from professional
+wrestling. It records events, people, promotions, and eras, and explains why they matter, so wrestling history
+is preserved in an organized catalogue for future readers.
+
+This is a history and research website, not a live results page or a streaming service. Its catalogue is called
+"The Crabtree Catalogue", and the project behind it is the International Professional Wrestling Heritage
+Registry (IPWHR).
 
 Please refer to the following documents for more details:
 
 - [Registry Charter](charter.md)
 - [Editorial Handbook](wrestling_handbook.md)
 - [Platform Architecture](platform_architecture.md)
+
+[Visit the Wrestling Heritage Registry](https://allseeingowl.github.io/world-wrestling-web/).
 
 ## 📖 Features
 

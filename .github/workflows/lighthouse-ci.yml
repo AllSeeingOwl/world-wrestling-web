@@ -28,7 +28,7 @@ jobs:
         # /world-wrestling-web base or every CSS and script request 404s.
         run: pnpm run build:test
       - name: Run Lighthouse CI
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           configPath: ./.lighthouserc.json
           uploadArtifacts: true
